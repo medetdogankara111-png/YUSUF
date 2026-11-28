@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">WORDNOTE</string>
+    <string name="nav_dashboard">Ana Sayfa</string>
+    <string name="nav_sticky_notes">Notlar</string>
+    <string name="nav_vocabulary">Kelimeler</string>
+    <string name="nav_quiz">Test</string>
+    <string name="nav_settings">Ayarlar</string>
+    <string name="ai_fab_description">WordNote AI Asistanını Aç</string>
+    <string name="ai_firebase_notice">Canlı Gemini yapay zeka yanıtları için Firebase AI Logic kurulumu gereklidir. Şu an örnek yer tutucu yanıtlar gösterilmektedir.</string>
+</resources>

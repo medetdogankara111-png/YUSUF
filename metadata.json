@@ -1,0 +1,6 @@
+{
+  "name": "WORDNOTE",
+  "description": "Yapay zeka destekli, yapışkan notlar ve aralıklı tekrar ile İngilizce kelime öğrenme platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
